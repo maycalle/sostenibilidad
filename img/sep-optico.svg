@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" role="img" aria-labelledby="t" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+  <title id="t">Separación óptica: un sensor de infrarrojos identifica cada plástico sobre la cinta y, al final, un chorro de aire desvía los plásticos elegidos a su contenedor.</title>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#16201a"/></marker></defs>
+  <rect width="320" height="190" rx="14" fill="#f5f6f0"/>
+  <!-- sensor -->
+  <rect x="64" y="14" width="84" height="30" rx="6" fill="#16201a"/>
+  <circle cx="106" cy="44" r="6" fill="#c8f34a" stroke="#16201a" stroke-width="2"/>
+  <text x="106" y="34" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">SENSOR</text>
+  <polygon points="106,50 76,104 136,104" fill="#ff6a4d" opacity=".22"/>
+  <g stroke="#ff6a4d" stroke-width="1.5" stroke-dasharray="3 3"><line x1="106" y1="50" x2="78" y2="104"/><line x1="106" y1="50" x2="134" y2="104"/></g>
+  <text x="152" y="68" font-size="11" font-weight="700" fill="#d6402a">luz infrarroja</text>
+  <!-- cinta -->
+  <rect x="14" y="118" width="196" height="14" rx="7" fill="#16201a"/>
+  <circle cx="22" cy="125" r="4" fill="#dfe3d8"/><circle cx="202" cy="125" r="4" fill="#dfe3d8"/>
+  <rect x="34" y="104" width="13" height="13" fill="#2f6fed" stroke="#16201a" stroke-width="1.5"/>
+  <rect x="98" y="104" width="13" height="13" fill="#ffb627" stroke="#16201a" stroke-width="1.5"/>
+  <rect x="150" y="104" width="13" height="13" fill="#2f6fed" stroke="#16201a" stroke-width="1.5"/>
+  <!-- boquilla de aire -->
+  <path d="M186,162 L200,148 L208,156 L194,170 Z" fill="#5b665e" stroke="#16201a" stroke-width="2"/>
+  <g stroke="#2f6fed" stroke-width="2" stroke-linecap="round"><line x1="206" y1="146" x2="212" y2="138"/><line x1="212" y1="152" x2="220" y2="144"/><line x1="200" y1="141" x2="205" y2="134"/></g>
+  <text x="120" y="182" font-size="10.5" font-weight="700">chorro de aire</text>
+  <!-- trayectorias -->
+  <path d="M212,112 Q246,72 270,84" fill="none" stroke="#2f6fed" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <rect x="236" y="74" width="12" height="12" fill="#2f6fed" stroke="#16201a" stroke-width="1.5"/>
+    <rect x="262" y="90" width="48" height="34" rx="3" fill="#fff" stroke="#16201a" stroke-width="2"/>
+  <text x="286" y="105" text-anchor="middle" font-size="10" font-weight="800">plástico</text>
+  <text x="286" y="118" text-anchor="middle" font-size="10" font-weight="800">tipo A</text>
+  <rect x="254" y="146" width="56" height="28" rx="3" fill="#fff" stroke="#16201a" stroke-width="2"/>
+  <text x="282" y="164" text-anchor="middle" font-size="10" font-weight="700">otros</text>
+  <path d="M214,130 q26,4 38,24" fill="none" stroke="#ffb627" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="14" y="152" font-size="11" fill="#5b665e">Cada plástico refleja</text>
+  <text x="14" y="166" font-size="11" fill="#5b665e">la luz de forma distinta</text>
+</svg>

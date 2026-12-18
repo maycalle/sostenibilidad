@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" role="img" aria-labelledby="t" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+  <title id="t">Separador magnético: un imán sobre la cinta atrae los trozos de hierro y acero; el resto sigue hacia el final de la cinta.</title>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#16201a"/></marker></defs>
+  <rect width="320" height="190" rx="14" fill="#f5f6f0"/>
+  <!-- imán -->
+  <rect x="96" y="14" width="128" height="34" rx="6" fill="#d6402a" stroke="#16201a" stroke-width="2.5"/>
+  <text x="160" y="36" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">IMÁN</text>
+  <!-- trozos de acero subiendo -->
+  <g fill="#9aa39c" stroke="#16201a" stroke-width="1.5">
+    <rect x="120" y="58" width="14" height="11" transform="rotate(-12 127 63)"/>
+    <rect x="160" y="66" width="12" height="12" transform="rotate(18 166 72)"/>
+    <rect x="190" y="56" width="15" height="10"/>
+  </g>
+  <g stroke="#5b665e" stroke-width="2" stroke-dasharray="3 3" marker-end="url(#a)">
+    <line x1="127" y1="108" x2="127" y2="76"/><line x1="166" y1="110" x2="166" y2="84"/><line x1="197" y1="108" x2="197" y2="72"/>
+  </g>
+  <!-- cinta -->
+  <rect x="14" y="118" width="250" height="14" rx="7" fill="#16201a"/>
+  <circle cx="22" cy="125" r="4" fill="#dfe3d8"/><circle cx="256" cy="125" r="4" fill="#dfe3d8"/>
+  <path d="M30,140 H120" stroke="#16201a" stroke-width="2" marker-end="url(#a)"/>
+  <!-- trozos que siguen -->
+  <rect x="44" y="104" width="13" height="13" fill="#2f6fed" stroke="#16201a" stroke-width="1.5"/>
+  <rect x="70" y="107" width="12" height="10" fill="#ff8c42" stroke="#16201a" stroke-width="1.5"/>
+  <rect x="226" y="106" width="12" height="11" fill="#a7d8e8" stroke="#16201a" stroke-width="1.5"/>
+  <!-- caída al final -->
+  <path d="M262,116 q22,6 26,34" fill="none" stroke="#16201a" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#a)"/>
+  <rect x="268" y="150" width="40" height="24" rx="3" fill="#fff" stroke="#16201a" stroke-width="2"/>
+  <text x="288" y="166" text-anchor="middle" font-size="10" font-weight="700">resto</text>
+  <text x="242" y="72" font-size="12" font-weight="800" fill="#16201a">hierro</text>
+  <text x="242" y="86" font-size="12" font-weight="800" fill="#16201a">y acero</text>
+  <text x="14" y="172" font-size="11" fill="#5b665e">El imán solo atrae lo ferromagnético</text>
+</svg>

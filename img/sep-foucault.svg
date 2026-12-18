@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" role="img" aria-labelledby="t" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+  <title id="t">Separador de corrientes de Foucault: al final de la cinta, un rotor de imanes gira muy rápido; el aluminio y el cobre salen lanzados lejos y el plástico cae cerca.</title>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#16201a"/></marker></defs>
+  <rect width="320" height="190" rx="14" fill="#f5f6f0"/>
+  <!-- cinta -->
+  <rect x="14" y="96" width="140" height="14" rx="7" fill="#16201a"/>
+  <circle cx="22" cy="103" r="4" fill="#dfe3d8"/>
+  <!-- rotor -->
+  <g transform="translate(154,103)">
+    <circle r="20" fill="#fff" stroke="#16201a" stroke-width="2.5"/>
+    <path d="M0,0 L0,-18 A18,18 0 0 1 18,0 Z" fill="#d6402a"/>
+    <path d="M0,0 L18,0 A18,18 0 0 1 0,18 Z" fill="#2f6fed"/>
+    <path d="M0,0 L0,18 A18,18 0 0 1 -18,0 Z" fill="#d6402a"/>
+    <path d="M0,0 L-18,0 A18,18 0 0 1 0,-18 Z" fill="#2f6fed"/>
+    <circle r="4" fill="#16201a"/>
+  </g>
+  <path d="M136,72 A30,30 0 0 1 180,78" fill="none" stroke="#16201a" stroke-width="2" marker-end="url(#a)"/>
+  <text x="154" y="62" text-anchor="middle" font-size="11" font-weight="700">gira muy rápido</text>
+  <!-- trozos en la cinta -->
+  <rect x="40" y="82" width="13" height="13" fill="#d4d9de" stroke="#16201a" stroke-width="1.5"/>
+  <rect x="70" y="84" width="12" height="11" fill="#2f6fed" stroke="#16201a" stroke-width="1.5"/>
+  <rect x="98" y="83" width="12" height="12" fill="#ff8c42" stroke="#16201a" stroke-width="1.5"/>
+  <!-- trayectorias -->
+  <path d="M170,88 Q232,20 282,120" fill="none" stroke="#ff8c42" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <rect x="222" y="40" width="12" height="11" fill="#ff8c42" stroke="#16201a" stroke-width="1.5"/>
+  <rect x="248" y="58" width="12" height="11" fill="#d4d9de" stroke="#16201a" stroke-width="1.5"/>
+  <path d="M174,112 q12,10 14,32" fill="none" stroke="#2f6fed" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <!-- contenedores -->
+  <rect x="160" y="146" width="56" height="28" rx="3" fill="#fff" stroke="#16201a" stroke-width="2"/>
+  <text x="188" y="164" text-anchor="middle" font-size="10" font-weight="700">no metales</text>
+  <rect x="244" y="124" width="66" height="50" rx="3" fill="#fff" stroke="#16201a" stroke-width="2"/>
+  <text x="277" y="146" text-anchor="middle" font-size="10.5" font-weight="800">aluminio</text>
+  <text x="277" y="160" text-anchor="middle" font-size="10.5" font-weight="800">y cobre</text>
+  <text x="14" y="140" font-size="11" fill="#5b665e">Rotor de imanes:</text>
+  <text x="14" y="154" font-size="11" fill="#5b665e">induce corrientes que</text>
+  <text x="14" y="168" font-size="11" fill="#5b665e">“lanzan” los metales</text>
+</svg>

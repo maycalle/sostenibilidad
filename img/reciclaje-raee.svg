@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+  <title id="t">Cómo se recicla un aparato electrónico</title>
+  <desc id="d">Proceso de reciclaje de aparatos eléctricos y electrónicos: 1 recogida en punto limpio o tienda, 2 transporte y clasificación, 3 descontaminación, donde se retiran baterías y sustancias peligrosas, 4 trituración y 5 separación. De la separación salen cinco materiales: hierro y acero con un imán, aluminio y cobre con corrientes de Foucault, plásticos con sensores ópticos, vidrio por densidad y placas electrónicas, que van a fundición para recuperar oro, plata, cobre y paladio. Los materiales recuperados vuelven a la industria para fabricar nuevos productos.</desc>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16201a"/></marker>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d6402a"/></marker>
+    <marker id="arg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14915a"/></marker>
+  </defs>
+  <rect width="1000" height="580" rx="24" fill="#f5f6f0"/>
+
+  <!-- Flechas entre etapas -->
+  <g stroke="#16201a" stroke-width="4" marker-end="url(#ar)">
+    <line x1="152" y1="95" x2="208" y2="95"/>
+    <line x1="332" y1="95" x2="388" y2="95"/>
+    <line x1="512" y1="95" x2="568" y2="95"/>
+    <line x1="692" y1="95" x2="748" y2="95"/>
+  </g>
+
+  <!-- Círculos de etapas -->
+  <g stroke="#16201a" stroke-width="3" fill="#fff">
+    <circle cx="90" cy="95" r="58"/>
+    <circle cx="270" cy="95" r="58"/>
+    <circle cx="450" cy="95" r="58"/>
+    <circle cx="630" cy="95" r="58"/>
+    <circle cx="810" cy="95" r="58"/>
+  </g>
+
+  <!-- 1 Recogida: contenedor -->
+  <g transform="translate(90,95)">
+    <rect x="-30" y="-20" width="60" height="50" rx="4" fill="#14915a" stroke="#16201a" stroke-width="2.5"/>
+    <rect x="-36" y="-30" width="72" height="12" rx="3" fill="#0c5e3a" stroke="#16201a" stroke-width="2.5"/>
+    <rect x="-12" y="-36" width="24" height="7" rx="3" fill="#16201a"/>
+    <text x="0" y="12" text-anchor="middle" font-size="15" font-weight="900" fill="#fff">RAEE</text>
+  </g>
+  <!-- 2 Transporte: camión -->
+  <g transform="translate(270,95)">
+    <rect x="-44" y="-24" width="56" height="38" rx="3" fill="#2f6fed" stroke="#16201a" stroke-width="2.5"/>
+    <path d="M12,-12 H30 L42,2 V14 H12 Z" fill="#c8f34a" stroke="#16201a" stroke-width="2.5"/>
+    <rect x="18" y="-7" width="11" height="9" fill="#fff" stroke="#16201a" stroke-width="1.5"/>
+    <circle cx="-26" cy="18" r="8" fill="#16201a"/><circle cx="26" cy="18" r="8" fill="#16201a"/>
+    <circle cx="-26" cy="18" r="3" fill="#dfe3d8"/><circle cx="26" cy="18" r="3" fill="#dfe3d8"/>
+  </g>
+  <!-- 3 Descontaminación: móvil y batería que se retira -->
+  <g transform="translate(450,95)">
+    <rect x="-36" y="-34" width="38" height="66" rx="7" fill="#dfe3d8" stroke="#16201a" stroke-width="2.5"/>
+    <rect x="-29" y="-20" width="24" height="40" rx="2" fill="none" stroke="#5b665e" stroke-width="2" stroke-dasharray="4 3"/>
+    <rect x="12" y="-14" width="24" height="38" rx="3" fill="#ffb627" stroke="#16201a" stroke-width="2.5"/>
+    <rect x="19" y="-19" width="10" height="5" fill="#16201a"/>
+    <path d="M24,-2 V10 M18,4 H30" stroke="#16201a" stroke-width="2.5"/>
+    <path d="M-6,-30 C6,-44 20,-40 24,-26" fill="none" stroke="#d6402a" stroke-width="3" marker-end="url(#arr)"/>
+  </g>
+  <!-- 4 Trituración -->
+  <g transform="translate(630,95)">
+    <rect x="-38" y="-32" width="76" height="30" rx="4" fill="#5b665e" stroke="#16201a" stroke-width="2.5"/>
+    <path d="M-34,-2 l6,10 l6,-10 l6,10 l6,-10 l6,10 l6,-10 l6,10 l6,-10 l6,10 l6,-10 l6,10" fill="none" stroke="#16201a" stroke-width="3"/>
+    <rect x="-28" y="16" width="9" height="7" fill="#9aa39c" transform="rotate(20 -24 19)"/>
+    <rect x="-10" y="22" width="8" height="8" fill="#ff8c42" transform="rotate(-15 -6 26)"/>
+    <rect x="6" y="15" width="10" height="6" fill="#2f6fed" transform="rotate(30 11 18)"/>
+    <rect x="20" y="24" width="8" height="7" fill="#14915a"/>
+    <rect x="-2" y="32" width="9" height="5" fill="#a7d8e8"/>
+  </g>
+  <!-- 5 Separación: imán sobre cinta -->
+  <g transform="translate(810,95)">
+    <path d="M-22,-38 V-14 A22,22 0 0 0 22,-14 V-38 H10 V-14 A10,10 0 0 1 -10,-14 V-38 Z" fill="#d6402a" stroke="#16201a" stroke-width="2.5"/>
+    <rect x="-22" y="-38" width="12" height="8" fill="#dfe3d8" stroke="#16201a" stroke-width="2"/>
+    <rect x="10" y="-38" width="12" height="8" fill="#dfe3d8" stroke="#16201a" stroke-width="2"/>
+    <rect x="-44" y="22" width="88" height="10" rx="5" fill="#16201a"/>
+    <circle cx="-38" cy="27" r="3" fill="#dfe3d8"/><circle cx="38" cy="27" r="3" fill="#dfe3d8"/>
+    <rect x="-32" y="12" width="9" height="9" fill="#9aa39c"/>
+    <rect x="-12" y="13" width="10" height="8" fill="#2f6fed"/>
+    <rect x="8" y="12" width="9" height="9" fill="#ff8c42"/>
+    <rect x="24" y="14" width="10" height="7" fill="#14915a"/>
+    <path d="M-28,8 V-6" stroke="#9aa39c" stroke-width="2" stroke-dasharray="2 3"/>
+  </g>
+
+  <!-- Nombres de etapas -->
+  <g text-anchor="middle" fill="#16201a">
+    <text x="90" y="178" font-size="17" font-weight="800">1. Recogida</text>
+    <text x="90" y="198" font-size="13" fill="#5b665e">punto limpio o tienda</text>
+    <text x="270" y="178" font-size="17" font-weight="800">2. Transporte</text>
+    <text x="270" y="198" font-size="13" fill="#5b665e">y clasificación por tipos</text>
+    <text x="450" y="178" font-size="17" font-weight="800">3. Descontaminación</text>
+    <text x="450" y="198" font-size="13" fill="#5b665e">¡siempre primero!</text>
+    <text x="630" y="178" font-size="17" font-weight="800">4. Trituración</text>
+    <text x="630" y="198" font-size="13" fill="#5b665e">trozos de pocos cm</text>
+    <text x="810" y="178" font-size="17" font-weight="800">5. Separación</text>
+    <text x="810" y="198" font-size="13" fill="#5b665e">física aplicada</text>
+  </g>
+
+  <!-- Residuos peligrosos -->
+  <path d="M450,206 V238" stroke="#d6402a" stroke-width="4" marker-end="url(#arr)"/>
+  <rect x="315" y="246" width="270" height="56" rx="12" fill="#fde7e2" stroke="#d6402a" stroke-width="2.5"/>
+  <text x="450" y="270" text-anchor="middle" font-size="14" font-weight="800" fill="#8a2a1b">Baterías y sustancias peligrosas</text>
+  <text x="450" y="290" text-anchor="middle" font-size="13" fill="#8a2a1b">se tratan por separado</text>
+
+  <!-- Reparto hacia los materiales -->
+  <path d="M810,206 V318" stroke="#16201a" stroke-width="4"/>
+  <path d="M106,318 H894" stroke="#16201a" stroke-width="4"/>
+  <g stroke="#16201a" stroke-width="4" marker-end="url(#ar)">
+    <line x1="106" y1="318" x2="106" y2="340"/>
+    <line x1="303" y1="318" x2="303" y2="340"/>
+    <line x1="500" y1="318" x2="500" y2="340"/>
+    <line x1="697" y1="318" x2="697" y2="340"/>
+    <line x1="894" y1="318" x2="894" y2="340"/>
+  </g>
+
+  <!-- Materiales recuperados -->
+  <g stroke="#16201a" stroke-width="2.5">
+    <rect x="26" y="348" width="160" height="104" rx="14" fill="#fff"/>
+    <rect x="223" y="348" width="160" height="104" rx="14" fill="#fff"/>
+    <rect x="420" y="348" width="160" height="104" rx="14" fill="#fff"/>
+    <rect x="617" y="348" width="160" height="104" rx="14" fill="#fff"/>
+    <rect x="814" y="348" width="160" height="104" rx="14" fill="#fff"/>
+  </g>
+  <g stroke="#16201a" stroke-width="1.5">
+    <rect x="94" y="358" width="24" height="18" rx="3" fill="#9aa39c"/>
+    <rect x="279" y="358" width="22" height="18" rx="3" fill="#d4d9de"/><rect x="305" y="358" width="22" height="18" rx="3" fill="#ff8c42"/>
+    <rect x="488" y="358" width="24" height="18" rx="3" fill="#2f6fed"/>
+    <rect x="685" y="358" width="24" height="18" rx="3" fill="#a7d8e8"/>
+    <rect x="882" y="358" width="24" height="18" rx="3" fill="#14915a"/>
+  </g>
+  <g text-anchor="middle" fill="#16201a">
+    <text x="106" y="398" font-size="15" font-weight="800">Hierro y acero</text>
+    <text x="106" y="420" font-size="13" fill="#5b665e">🧲 imán</text>
+    <text x="303" y="398" font-size="15" font-weight="800">Aluminio y cobre</text>
+    <text x="303" y="420" font-size="13" fill="#5b665e">⚡ corrientes de</text>
+    <text x="303" y="437" font-size="13" fill="#5b665e">Foucault</text>
+    <text x="500" y="398" font-size="15" font-weight="800">Plásticos</text>
+    <text x="500" y="420" font-size="13" fill="#5b665e">💡 sensor óptico</text>
+    <text x="500" y="437" font-size="13" fill="#5b665e">(infrarrojos)</text>
+    <text x="697" y="398" font-size="15" font-weight="800">Vidrio</text>
+    <text x="697" y="420" font-size="13" fill="#5b665e">💧 densidad</text>
+    <text x="894" y="398" font-size="15" font-weight="800">Placas</text>
+    <text x="894" y="420" font-size="13" fill="#5b665e">🔥 fundición: oro,</text>
+    <text x="894" y="437" font-size="13" fill="#5b665e">plata, cobre, paladio</text>
+  </g>
+
+  <!-- Nueva vida -->
+  <g stroke="#14915a" stroke-width="4" marker-end="url(#arg)">
+    <line x1="106" y1="456" x2="106" y2="488"/>
+    <line x1="303" y1="456" x2="303" y2="488"/>
+    <line x1="500" y1="456" x2="500" y2="488"/>
+    <line x1="697" y1="456" x2="697" y2="488"/>
+    <line x1="894" y1="456" x2="894" y2="488"/>
+  </g>
+  <rect x="26" y="494" width="948" height="62" rx="16" fill="#14915a" stroke="#16201a" stroke-width="2.5"/>
+  <text x="500" y="520" text-anchor="middle" font-size="18" font-weight="800" fill="#fff">♻ Materias primas recuperadas → nuevos productos (automóviles, electrónica…)</text>
+  <text x="500" y="543" text-anchor="middle" font-size="14" fill="#e3f6ea">En las plantas autorizadas se recupera entre el 85 % y el 95 % de los materiales</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" role="img" aria-labelledby="t" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+  <title id="t">Separación por densidad: en un tanque con agua, los plásticos ligeros flotan y el vidrio y los metales, más densos, se hunden.</title>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#16201a"/></marker></defs>
+  <rect width="320" height="190" rx="14" fill="#f5f6f0"/>
+  <!-- tanque -->
+  <path d="M30,24 V164 Q30,174 40,174 H200 Q210,174 210,164 V24" fill="none" stroke="#16201a" stroke-width="3"/>
+  <path d="M32,54 H208 V164 Q208,172 200,172 H40 Q32,172 32,164 Z" fill="#cfe8f5"/>
+  <path d="M32,54 q11,-5 22,0 t22,0 t22,0 t22,0 t22,0 t22,0 t22,0 t22,0" fill="none" stroke="#2f6fed" stroke-width="2"/>
+  <text x="44" y="110" font-size="11" font-weight="700" fill="#1f4fc0">agua</text>
+  <!-- flotan -->
+  <rect x="58" y="44" width="16" height="10" fill="#2f6fed" stroke="#16201a" stroke-width="1.5"/>
+  <rect x="104" y="43" width="18" height="10" fill="#2f6fed" stroke="#16201a" stroke-width="1.5"/>
+  <rect x="150" y="44" width="15" height="10" fill="#7a5cff" stroke="#16201a" stroke-width="1.5"/>
+  <!-- se hunden -->
+  <rect x="62" y="154" width="16" height="14" fill="#a7d8e8" stroke="#16201a" stroke-width="1.5"/>
+  <rect x="112" y="156" width="14" height="12" fill="#9aa39c" stroke="#16201a" stroke-width="1.5"/>
+  <rect x="158" y="153" width="16" height="15" fill="#a7d8e8" stroke="#16201a" stroke-width="1.5"/>
+  <g stroke="#16201a" stroke-width="2" marker-end="url(#a)">
+    <line x1="90" y1="120" x2="90" y2="78"/>
+    <line x1="140" y1="96" x2="140" y2="140"/>
+  </g>
+  <!-- etiquetas -->
+  <text x="220" y="56" font-size="12" font-weight="800">⬆ Flota</text>
+  <text x="220" y="72" font-size="10.5" fill="#5b665e">plásticos:</text>
+  <text x="220" y="85" font-size="10.5" fill="#5b665e">menos densos</text>
+  <text x="220" y="98" font-size="10.5" fill="#5b665e">que el agua</text>
+  <text x="220" y="140" font-size="12" font-weight="800">⬇ Se hunde</text>
+  <text x="220" y="156" font-size="10.5" fill="#5b665e">vidrio y metales:</text>
+  <text x="220" y="169" font-size="10.5" fill="#5b665e">más densos</text>
+</svg>
